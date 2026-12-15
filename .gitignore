@@ -1,6 +1,32 @@
+# Java compiled files
 *.class
+
+# Executable files
 *.exe
+
+# Log and temporary files
 *.log
 *.tmp
 tempCodeRunnerFile.java
+
+# VS Code settings
 .vscode/
+
+# Java tools
+*.ctxt
+.mtj.tmp/
+
+# Java archives
+*.jar
+*.war
+*.nar
+*.ear
+
+# Other archives
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
